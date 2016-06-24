@@ -1,1 +1,1 @@
-[Megam](https://www.megam.io) [GitHub](https://github.com/)
+[Megam Website](https://www.megam.io) | [Vertice Website](http://vertice.megam.io/)
