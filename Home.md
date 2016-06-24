@@ -14,7 +14,7 @@ If you wish to contribute [email us at: info@megam.io](info@megam.io)
 
 ***
 
-Jump to: [First steps](#first) - [Setting up a development environment](#settingup) - [Building from source](#building)
+Jump to: [First steps](#first) - [Setting up a development environment](#setting-up-a-deveopment-environment) - [Building from source](#building)
 
 ## First steps
 
@@ -34,14 +34,9 @@ We develop on **Ubuntu 15.x + /CentOS 7.x / Archlinux**.
 
 * Git should be working your system, type  `git`
 
-```
       $ git
 
-```
-
 * Familiarity with our [GitHub primer](/vertice/github)
-
-
 
 ## Installing from source
 
