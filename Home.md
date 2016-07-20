@@ -28,9 +28,9 @@ For external contributors here are the guidelines.
 
 ## Setting up a development environment
 
-You should have **Ubuntu 14.04 +/Cent OS 7.x/Fedora 23** or any Linux distro. 
+You should have **Ubuntu 14/16 + ** or any Linux distro. 
 
-We develop on **Ubuntu 15.x + /CentOS 7.x / Archlinux**.
+We develop on **Ubuntu 14/16 + /CentOS 7.x / Archlinux**.
 
 * Git should be working your system, type  `git`
 
